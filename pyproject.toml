@@ -25,3 +25,8 @@ dev = [
     "ruff",
     "mypy",
 ]
+
+data = [
+    "datasets",
+    "huggingface-hub",
+]
